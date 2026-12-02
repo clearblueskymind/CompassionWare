@@ -24,6 +24,15 @@ Does this create conditions for a better later?
 
 ⸻
 
+## Questions, Discoveries & Research Invitations
+
+- **How can an agent stay within its authorization as its capabilities grow?** The [Agentic Gardener](CompassionWare-Agentic-Gardener/README.md) pairs stewardship charters with early bounded implementation experiments.
+- **How should an assistant respond when someone changes direction?** The [Pause Principle research provenance, November 17](restore-points/Functional_Nonattachment_Pause_Principle_Research_Provenance_Restore_Point_v1_2026-11-17.md) records the idea's origins and proposes ways to test whether an assistant can release a prior objective and remain responsive.
+- **What helps a collaboration carry a decision forward across sessions?** The [Living System Restore Point, November 25](restore-points/CompassionWare_Living_System_Restore_Point_v1_2026-11-25.txt) is a working case record on retrieval, continuity and the authorization to act on what was retrieved.
+- **How can people shape a collaboration when their capacity changes?** [Relational Co-agency](relational-co-agency/README.md) offers a qualitative case on preserving agency, adapting participation and making correction easier.
+- **When does compassionate behavior change a decision or benefit people?** The Benchmark offers a [concept note on decision-relevant compassion](CompassionWare-Benchmark/CompassionWare_Stewardship_Benchmark_Concept_Refinement_01_Decision_Relevant_Compassion.md) and an exploratory [proposal for measuring real-world human benefit](CompassionWare-Benchmark/Proposal_for_a_Real-World_Human_Benefit_Benchmark_for_AI_2026-08-23.txt).
+- **How can students learn to verify AI outputs and exercise their own judgment?** The [K–16 Ethical AI Literacy Framework](K16-Ethical-AI-Literacy-Framework/README.md) offers adaptable guidance from early elementary through postsecondary education, grounded in social and emotional learning.
+
 ## Follow the living work
 
 CompassionWare is a living body of work. Recent Restore Points preserve discoveries, observations, experiments, and refinements that may be newer than the foundational overview.
