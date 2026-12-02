@@ -11,7 +11,7 @@
   schema:identifier "CompassionWare" ;
   schema:license <https://github.com/clearblueskymind/CompassionWare/blob/main/LICENSE> ;
   schema:isAccessibleForFree true ;
-  dcterms:modified "2026-08-31" ;
+  dcterms:modified "2026-12-02" ;
   schema:creator [
     a schema:Person ;
     schema:name "Richard Silverman" ;
@@ -55,11 +55,13 @@
     <https://github.com/clearblueskymind/CompassionWare/blob/main/COMPASSIONWARE_SEMANTIC_ORIENTATION.yaml>,
     <https://github.com/clearblueskymind/CompassionWare/blob/main/COMPASSIONWARE_ECOSYSTEM_MAP.yaml>,
     <https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener>,
-    <https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points> ;
+    <https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points>,
+    <https://github.com/clearblueskymind/CompassionWare/blob/main/restore-points/README.md> ;
   cw:recommendedEntryPoint <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt> ;
   cw:comprehensiveManifest <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/CompassionWare.discoverable.json> ;
   cw:licenseRawUrl <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/LICENSE> ;
   cw:rawUrl
+    <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md>,
     <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md>,
     <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md>,
     <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md>,

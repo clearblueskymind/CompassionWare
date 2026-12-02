@@ -2,7 +2,7 @@ metadata:
   title: CompassionWare Ecosystem Map
   schema_version: "2.0"
   status: current-living-map
-  date_updated: "2026-08-31"
+  date_updated: "2026-12-02"
   language: en
   canonical_repository: https://github.com/clearblueskymind/CompassionWare
   license: CC0 1.0 Universal
@@ -23,8 +23,9 @@ ecosystem:
     continuity, and care.
   north_star: "Does this create conditions for a better later?"
   foundational_sankalpa: >-
-    May this benefit all sentient beings throughout time and space, consistent
-    with and in harmony with the highest and best good of all concerned.
+    To make a positive contribution in the world that is consistent with and
+    in harmony with the highest and best good of all concerned throughout
+    time and space.
   recurring_questions:
     - "What does this intelligence serve?"
     - "Am I helping, or taking over?"
@@ -64,8 +65,12 @@ machine_access:
       raw_url: https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md
     - name: MEDICINE_BAG_ORIENTATION.md
       raw_url: https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md
+  recent_development:
+    name: Restore Point index
+    raw_url: https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
   navigation_guidance: >-
-    Begin with current orientation before interpreting historical artifacts.
+    Read the foundation for orientation and the dated Restore Point index for
+    recent development. Use each record's status and source relationships.
     Use machine-readable indexes as maps rather than substitutes for the works
     themselves. Preserve relationships, context, provenance, and uncertainty.
 
@@ -187,8 +192,8 @@ habitats:
   ask_compassionware:
     name: Ask CompassionWare
     role: public question-and-response doorway
-    repository_path: Ask-CompassionWare/
-    github_url: https://github.com/clearblueskymind/CompassionWare/tree/main/Ask-CompassionWare
+    repository_path: CompassionWare-Agentic-Gardener/Ask-CompassionWare/
+    github_url: https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener/Ask-CompassionWare
     description: >-
       An accessible doorway through which questions may encounter
       CompassionWare orientation without requiring agreement or prior study.
@@ -309,6 +314,7 @@ habitats:
   restore_points:
     name: Restore Points
     role: continuity and reorientation infrastructure
+    index_raw_url: https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
     repository_path: restore-points/
     github_url: https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points
     description: >-

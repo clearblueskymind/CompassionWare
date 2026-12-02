@@ -1,12 +1,12 @@
 # CompassionWare Metadata Index
 # Forward-facing machine-readable index of canonical orientation,
 # discovery, stewardship, continuity, and metadata resources.
-# Updated: 2026-08-31
+# Updated: 2026-12-02
 
 schema_version: "2.0"
 project: CompassionWare
 metadata_status: current-forward-facing
-date_updated: "2026-08-31"
+date_updated: "2026-12-02"
 language: en
 
 description: >-
@@ -28,8 +28,9 @@ license:
 north_star: "Does this create conditions for a better later?"
 
 foundational_sankalpa: >-
-  May this benefit all sentient beings throughout time and space, consistent
-  with and in harmony with the highest and best good of all concerned.
+  To make a positive contribution in the world that is consistent with and
+  in harmony with the highest and best good of all concerned throughout time
+  and space.
 
 purpose: >-
   This index helps humans, language models, autonomous agents, agentic AI
@@ -60,6 +61,7 @@ recommended_entry_sequence:
   - llms.txt
   - README.md
   - SANKALPA.md
+  - restore-points/README.md
   - AGENTS.md
   - STEWARD_ORIENTATION.md
   - MEDICINE_BAG_ORIENTATION.md
@@ -71,6 +73,7 @@ recommended_entry_sequence_raw_urls:
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md
+  - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md
   - https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md
@@ -456,6 +459,8 @@ principal_collections:
   - name: Restore Points
     relative_path: /restore-points/
     github_url: https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points
+    index_url: https://github.com/clearblueskymind/CompassionWare/blob/main/restore-points/README.md
+    index_raw_url: https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
     role: Developmental continuity, reorientation, and recoverable project memory.
 
 historical_provenance:

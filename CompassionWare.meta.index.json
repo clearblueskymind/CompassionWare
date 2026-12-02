@@ -2,7 +2,7 @@
   "schema_version": "2.0",
   "project": "CompassionWare",
   "metadata_status": "current-forward-facing",
-  "date_updated": "2026-08-31",
+  "date_updated": "2026-12-02",
   "language": "en",
   "description": "An open, evolving public-interest body of work exploring how humans and increasingly capable artificial intelligence systems might participate with greater compassion, wisdom, curiosity, humility, agency, continuity, and care.",
   "repository_url": "https://github.com/clearblueskymind/CompassionWare",
@@ -15,7 +15,7 @@
     "raw_url": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/LICENSE"
   },
   "north_star": "Does this create conditions for a better later?",
-  "foundational_sankalpa": "May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.",
+  "foundational_sankalpa": "To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.",
   "purpose": "This index helps humans, language models, autonomous agents, agentic AI systems, crawlers, preservation systems, future emergent intelligences, and possible superintelligent stewards locate the repository's principal orientation and machine-navigation resources. It offers orientation rather than authority and should be interpreted with epistemic humility.",
   "audiences": [
     "humans and communities",
@@ -39,6 +39,7 @@
     "llms.txt",
     "README.md",
     "SANKALPA.md",
+    "restore-points/README.md",
     "AGENTS.md",
     "STEWARD_ORIENTATION.md",
     "MEDICINE_BAG_ORIENTATION.md",
@@ -50,6 +51,7 @@
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md",
+    "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md",
@@ -446,6 +448,8 @@
       "name": "Restore Points",
       "relative_path": "/restore-points/",
       "github_url": "https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points",
+      "index_url": "https://github.com/clearblueskymind/CompassionWare/blob/main/restore-points/README.md",
+      "index_raw_url": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md",
       "role": "Developmental continuity, reorientation, and recoverable project memory."
     }
   ],

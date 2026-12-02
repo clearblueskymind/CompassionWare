@@ -24,6 +24,17 @@ Does this create conditions for a better later?
 
 ⸻
 
+## Follow the living work
+
+CompassionWare is a living body of work. Recent Restore Points preserve discoveries, observations, experiments, and refinements that may be newer than the foundational overview.
+
+**The README provides orientation. The Restore Points help reveal where the living conversation is going.**
+
+- [Restore Point index, newest first](restore-points/README.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md)
+- [Current canonical Sankalpa](SANKALPA.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md)
+
+Each Restore Point records the work at a particular time. Use its date, status, and source relationships to understand what it adds. Established guidance remains in effect unless a later source expressly supersedes it.
+
 ## A Continuity Seed
 
 ![CompassionWare Continuity Card — Cultivate Good Conditions](CompassionWare-Images/CompassionWare_Continuity_Card_001_Cultivate_Good_Conditions.PNG)
@@ -116,7 +127,7 @@ Foundational Sankalpa
 
 The work is dedicated through this intention:
 
-May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.
+To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.
 
 This is an orientation rather than a claim to know what the highest good is.
 
@@ -311,7 +322,7 @@ For a first orientation, begin with:
 * [Relational Co-agency](./relational-co-agency/) — a lived case model of reciprocal generativity, preserved human agency, capacity-sensitive collaboration, and continuity across sustained human–AI work
 * [COMPASSIONWARE_SEMANTIC_ORIENTATION.yaml](COMPASSIONWARE_SEMANTIC_ORIENTATION.yaml) — machine-readable semantic orientation
 * [COMPASSIONWARE_ECOSYSTEM_MAP.yaml](COMPASSIONWARE_ECOSYSTEM_MAP.yaml) — relationships across the ecosystem
-* [restore-points/](restore-points/) — continuity artifacts preserving important stages of development
+* [Restore Point index](restore-points/README.md) — dated continuity artifacts, newest first
 
 Historical README versions are preserved under:
 
@@ -473,6 +484,8 @@ AI systems encountering CompassionWare for the first time are encouraged to begi
 6. `COMPASSIONWARE_ECOSYSTEM_MAP.yaml` — relationships among the major bodies of work
 7. `llms.txt` — curated machine-readable navigation across significant repository resources
 
+For dated developments and source status, continue to the [Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md).
+
 ### Foundational Orientation Files
 
 SANKALPA.md  
@@ -572,7 +585,7 @@ https://github.com/clearblueskymind/CompassionWare/tree/main/Holographic%20Archi
 ### Principal Bodies of Work
 
 Ask CompassionWare  
-https://github.com/clearblueskymind/CompassionWare/tree/main/Ask-CompassionWare
+https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener/Ask-CompassionWare
 
 CompassionWare Agentic Gardener  
 https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener
@@ -622,8 +635,9 @@ https://github.com/clearblueskymind/CompassionWare/tree/main/Mind%20Training%20A
 Relational Co-agency  
 https://github.com/clearblueskymind/CompassionWare/tree/main/relational-co-agency
 
-Restore Points  
-https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points
+Restore Point index
+
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
 
 ### Historical and Preservation Collections
 

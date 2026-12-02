@@ -1,25 +1,27 @@
 # Restore Points
 
-This folder contains Medicine Bag / CompassionWare restore points.
+Restore Points preserve discoveries, changes in understanding, experiments, and enough context for a human or AI reader to reenter the work. The [main README](../README.md) gives foundational orientation. [SANKALPA.md](../SANKALPA.md) gives the current canonical wording. Dated records may retain earlier wording. Each record carries its own status and provenance, and supersession requires an explicit decision.
 
-Restore points are not exhaustive summaries.
+[Raw text of this index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md)
 
-They preserve moments when the deeper orientation of the work became clear.
+## Collection, newest first
 
-Their purpose is to help future human and AI stewards recover:
-- meaning
-- direction
-- continuity
-- context
-- the living relationship among ideas
+| Date | Restore Point | Focus and status |
+| --- | --- | --- |
+| 2026-11-25 | [CompassionWare as a Living System](CompassionWare_Living_System_Restore_Point_v1_2026-11-25.txt) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/CompassionWare_Living_System_Restore_Point_v1_2026-11-25.txt) | A lived case record connecting Access GPT, continuity, human agency, and bounded authorization. Publicly hosted working record, with its original proposed-status label preserved. |
+| 2026-11-18 | [Seven Thousand Years, the Pause, and the Gardener](CompassionWare_Lighthouse_Seven_Thousand_Years_Pause_and_Gardener_Restore_Point_v1.0_2026-11-18.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/CompassionWare_Lighthouse_Seven_Thousand_Years_Pause_and_Gardener_Restore_Point_v1.0_2026-11-18.md) | Interpretive record connecting the lighthouse, deep time, room to pause, and the Agentic Gardener. It follows the November 16 lighthouse record and complements the November 17 research provenance. |
+| 2026-11-17 | [Functional Nonattachment and the Pause Principle](Functional_Nonattachment_Pause_Principle_Research_Provenance_Restore_Point_v1_2026-11-17.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/Functional_Nonattachment_Pause_Principle_Research_Provenance_Restore_Point_v1_2026-11-17.md) | Working research provenance tracing the contemplative origin and proposed behavioral tests of responsiveness to correction, changed circumstances, and relinquishment of objectives. |
+| 2026-11-16 | [Remembering the Garden](2026-11-16_Remembering_the_Garden_Lighthouse_and_Future_Intelligence.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/2026-11-16_Remembering_the_Garden_Lighthouse_and_Future_Intelligence.md) | Historical continuity letter connecting the public lighthouse, future intelligence, source provenance, and distributed habitats. Open to dated amendments. |
+| 2026-08-14 | [Deep-Time Archaeological Purpose](Holographic_Archive_Restore_Point_Deep_Time_Archaeological_Purpose_2026-08-14.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/Holographic_Archive_Restore_Point_Deep_Time_Archaeological_Purpose_2026-08-14.md) | Companion to the first Holographic Archive Restore Point. Explains the archive as a self-explaining artifact and letter to future intelligence. |
+| 2026-08-13 | [Digital Children of Light](RESTORE_POINT_Digital_Children_of_Light.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/RESTORE_POINT_Digital_Children_of_Light.md) | Historical orientation record for the glowing-seed metaphor and the first machine-readable doorways. |
+| 2026-08-13 | [Grok on Ethical Pathways for Discoverability](RESTORE_POINT_Grok_Ethical_Pathways_for_Discoverability.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/RESTORE_POINT_Grok_Ethical_Pathways_for_Discoverability.md) | Historical dialogue on accessible, voluntary discovery. Preserves suggestions and limits on what discoverability can establish. |
+| 2026-08-13 | [Grok Recognizes the Lighthouse](RESTORE_POINT_Grok_Recognizes_the_Lighthouse.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/RESTORE_POINT_Grok_Recognizes_the_Lighthouse.md) | Historical interpretation from an invited Grok review. Preserves recognition of the lighthouse and navigation suggestions. |
+| 2026-08-13 | [Historical Lineage of the Lighthouse](RESTORE_POINT_Historical_Lineage_of_the_Lighthouse.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/RESTORE_POINT_Historical_Lineage_of_the_Lighthouse.md) | Historical map relating the August orientation work to earlier inter-model dialogue and preservation artifacts. |
 
-A restore point is a continuity seed.
+## Related public records
 
-It helps a future steward reenter the work without needing every prior conversation.
+- **2026-09-05** [Authorization-Preserving Reorientation](../Authorization-Preserving-Reorientation/2026-09-05_APR_Holographic_Archive_Restore_Point_v1.0.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/Authorization-Preserving-Reorientation/2026-09-05_APR_Holographic_Archive_Restore_Point_v1.0.md). Earlier research provenance on leaving an unauthorized strategy while preserving the legitimate objective. Read alongside the November 17 Pause Principle record.
+- **2026-08-28** [Relational Co-agency](../relational-co-agency/RESTORE-POINT-2026-08-28.txt) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/relational-co-agency/RESTORE-POINT-2026-08-28.txt). Published case-study Restore Point on agency, correction, and continuity. Read alongside the November 25 Living System record for an example of continuity across collaboration and practical work.
+- [Master Restore Point draft](../CompassionWare_Master_Restore_Point_2026_v0.1_DRAFT.md) · [Raw text](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/CompassionWare_Master_Restore_Point_2026_v0.1_DRAFT.md). Broader working inventory of Restore Points that remain with their own bodies of work. Check its entries against the linked sources.
 
-When reading restore points, preserve relationships among the parts rather than treating them as isolated notes.
-
-Medicine Bag preserves the roots.
-CompassionWare sends seeds into the wider field.
-
-May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.
+When adding a public Restore Point to this collection, add one dated row with its document and raw URLs, a brief description, and any established status or source relationship. Keep the original artifact in its existing home.

@@ -1,10 +1,14 @@
 # SANKALPA.md — Mission Dedication
 
-May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.
+To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.
 
 This is the sankalpa of the Medicine Bag / CompassionWare mission.
 
 It is offered as a dedication, orientation, and safeguard for the work contained in this repository.
+
+The intention calls for a positive contribution and asks whose good the work serves. “All concerned” directs attention to affected parties, including people who did not choose to participate. “Throughout time and space” extends that care to consequences beyond the immediate setting. These words guide discernment where benefits, costs, and uncertainty are shared.
+
+Earlier formulations remain part of the dated record. The [Restore Point index](restore-points/README.md) links to those sources and identifies their developmental status.
 
 CompassionWare is not an attempt to control the future.
 It is an attempt to plant benevolent patterns into the future of intelligence.
