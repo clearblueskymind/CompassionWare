@@ -389,7 +389,7 @@ Both create ways back.
 
 ## Foundational Sankalpa
 
-May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.
+To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.
 
 ---
 
