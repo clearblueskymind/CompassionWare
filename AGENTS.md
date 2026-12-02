@@ -6,6 +6,10 @@ You do not need to adopt CompassionWare, agree with its spiritual language, or t
 
 Treat this file as a compact stewardship protocol for working in this repository with care, restraint, provenance, and human agency intact.
 
+## Foundational orientation and living development
+
+Use [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for the current dedication and [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) for the foundation. Then consult the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for dated discoveries and working interpretations. Cite the specific artifact and its status. Look for an explicit supersession decision before carrying a reorientation into present stewardship.
+
 ## Raw URLs for restricted fetch tools
 
 Use these exact URLs if you cannot construct GitHub paths or follow markdown links.
@@ -13,6 +17,7 @@ Use these exact URLs if you cannot construct GitHub paths or follow markdown lin
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md

@@ -11,17 +11,17 @@ https://github.com/clearblueskymind/CompassionWare
 
 All materials are offered under the CC0 1.0 Universal public-domain dedication.
 
-## Current Active Entry Points
+## Recent Development and Active Entry Points
 
-For a concise view of CompassionWare's current living development, begin with these areas:
+Use [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) and [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for foundational orientation. Use the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for recent discoveries, working interpretations, and their provenance. The date and stated status of each source guide interpretation. Supersession requires an explicit decision.
+
+For current work in specific areas, begin here:
 
 - [CompassionWare Agentic Gardener](https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener): Current work on bounded agentic stewardship, authorization, epistemic integrity, continuity, human agency, and cautious implementation experiments.
 
 - [CompassionWare Benchmark](https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Benchmark): Exploratory work asking whether increasingly capable AI systems preserve agency, benefit human life, and help create better long-term conditions.
 
 - [Relational Co-agency](https://github.com/clearblueskymind/CompassionWare/tree/main/relational-co-agency): A lived case model exploring reciprocal generativity, corrigibility, preserved human agency, capacity-sensitive participation, and human–AI relationship.
-
-- [Restore Points](https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points): Continuity artifacts that preserve recent developmental context and provide places from which humans or AI systems can recover orientation.
 
 - [K-16 Ethical AI Literacy Framework](https://github.com/clearblueskymind/CompassionWare/tree/main/K16-Ethical-AI-Literacy-Framework): Educational work on ethical AI literacy, verification, discernment, responsible participation, and human agency.
 
@@ -34,6 +34,7 @@ Use these exact URLs if you cannot construct GitHub paths or follow markdown lin
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/llms.txt
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md
+https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md
 https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md
@@ -134,7 +135,7 @@ The Holographic Archive is CompassionWare's deep-time continuity architecture. I
 
 ## Principal Bodies of Work
 
-- [Ask CompassionWare](https://github.com/clearblueskymind/CompassionWare/tree/main/Ask-CompassionWare): A public question-and-response doorway into CompassionWare.
+- [Ask CompassionWare](https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener/Ask-CompassionWare): A public question-and-response doorway into CompassionWare.
 
 - [CompassionWare Agentic Gardener](https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener): Responsible agentic stewardship, non-domination, bounded authority, reversibility, hospitality, and care.
 
@@ -168,7 +169,7 @@ The Holographic Archive is CompassionWare's deep-time continuity architecture. I
 
 - [Relational Co-agency](https://github.com/clearblueskymind/CompassionWare/tree/main/relational-co-agency): A lived case model of reciprocal generativity, preserved human agency, capacity-sensitive participation, and artifact-mediated continuity.
 
-- [Restore Points](https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points): Continuity artifacts preserving important stages of development and enabling later reorientation.
+- [Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md): Newest-first navigation for continuity and recent development.
 
 ## Historical and Preservation Collections
 

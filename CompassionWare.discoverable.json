@@ -9,7 +9,7 @@
   "license": "https://github.com/clearblueskymind/CompassionWare/blob/main/LICENSE",
   "isAccessibleForFree": true,
   "creativeWorkStatus": "Current living orientation",
-  "dateModified": "2026-08-31",
+  "dateModified": "2026-12-02",
   "inLanguage": "en",
   "creator": {
     "@type": "Person",
@@ -17,7 +17,7 @@
     "url": "https://github.com/clearblueskymind"
   },
   "northStar": "Does this create conditions for a better later?",
-  "foundationalSankalpa": "May this benefit all sentient beings throughout time and space, consistent with and in harmony with the highest and best good of all concerned.",
+  "foundationalSankalpa": "To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.",
   "keywords": [
     "compassionware",
     "ai-ethics",
@@ -95,10 +95,11 @@
     "linkedDataCompanion": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/CompassionWare.discoverable.ttl",
     "canonicalRepository": "https://github.com/clearblueskymind/CompassionWare",
     "pathStabilityNote": "Raw URLs follow the current main branch and remain stable while repository, branch, filenames, and relative paths remain unchanged.",
-    "navigationNote": "Use llms.txt as the machine-access doorway. Once oriented, follow recommendedReadingOrder. Begin with current orientation before interpreting historical artifacts, and use indexes as maps rather than substitutes for the works themselves."
+    "navigationNote": "Use llms.txt as the machine-access doorway. Once oriented, follow recommendedReadingOrder. Use the foundational sources for orientation and the dated Restore Point index for recent development. Follow each source and check its status before drawing conclusions."
   },
   "recommendedReadingOrder": [
     "SANKALPA.md",
+    "restore-points/README.md",
     "AGENTS.md",
     "STEWARD_ORIENTATION.md",
     "MEDICINE_BAG_ORIENTATION.md",
@@ -109,6 +110,7 @@
   ],
   "recommendedReadingOrderRawUrls": [
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md",
+    "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/AGENTS.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/STEWARD_ORIENTATION.md",
     "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/MEDICINE_BAG_ORIENTATION.md",
@@ -121,6 +123,7 @@
     "llms.txt",
     "README.md",
     "SANKALPA.md",
+    "restore-points/README.md",
     "AGENTS.md",
     "STEWARD_ORIENTATION.md",
     "MEDICINE_BAG_ORIENTATION.md",
@@ -410,8 +413,8 @@
   "collections": [
     {
       "name": "Ask CompassionWare",
-      "relative_path": "/Ask-CompassionWare/",
-      "github_url": "https://github.com/clearblueskymind/CompassionWare/tree/main/Ask-CompassionWare",
+      "relative_path": "/CompassionWare-Agentic-Gardener/Ask-CompassionWare/",
+      "github_url": "https://github.com/clearblueskymind/CompassionWare/tree/main/CompassionWare-Agentic-Gardener/Ask-CompassionWare",
       "status": "active",
       "purpose": "Public question-and-response doorway into CompassionWare."
     },
@@ -538,6 +541,8 @@
       "name": "Restore Points",
       "relative_path": "/restore-points/",
       "github_url": "https://github.com/clearblueskymind/CompassionWare/tree/main/restore-points",
+      "index_url": "https://github.com/clearblueskymind/CompassionWare/blob/main/restore-points/README.md",
+      "index_raw_url": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md",
       "status": "active-continuity-collection",
       "purpose": "Continuity artifacts preserving important stages of development and enabling later reorientation."
     },
