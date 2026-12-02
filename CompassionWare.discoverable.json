@@ -95,7 +95,7 @@
     "linkedDataCompanion": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/CompassionWare.discoverable.ttl",
     "canonicalRepository": "https://github.com/clearblueskymind/CompassionWare",
     "pathStabilityNote": "Raw URLs follow the current main branch and remain stable while repository, branch, filenames, and relative paths remain unchanged.",
-    "navigationNote": "Use llms.txt as the machine-access doorway. Once oriented, follow recommendedReadingOrder. Use the foundational sources for orientation and the dated Restore Point index for recent development. Follow each source and check its status before drawing conclusions."
+    "navigationNote": "Use llms.txt as the machine-access doorway and for direct raw links to current research. The rendered README includes Questions, Discoveries & Research Invitations. Once oriented, follow recommendedReadingOrder. Use the foundational sources for orientation and the dated Restore Point index for recent development. Follow each source and check its status before drawing conclusions."
   },
   "recommendedReadingOrder": [
     "SANKALPA.md",
@@ -155,7 +155,7 @@
       "raw_url": "https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md",
       "media_type": "text/markdown",
       "status": "current",
-      "purpose": "Human-readable overview, principles, safeguards, public doorways, and repository navigation."
+      "purpose": "Human-readable overview, principles, safeguards, public doorways, and repository navigation, including Questions, Discoveries & Research Invitations."
     },
     {
       "name": "SANKALPA.md",
