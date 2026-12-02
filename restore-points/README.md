@@ -4,6 +4,10 @@ Restore Points preserve discoveries, changes in understanding, experiments, and 
 
 [Raw text of this index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md)
 
+## Start here for current research
+
+The [November 25 Living System case](CompassionWare_Living_System_Restore_Point_v1_2026-11-25.txt) connects continuity with human authorization. The [November 18 lighthouse record](CompassionWare_Lighthouse_Seven_Thousand_Years_Pause_and_Gardener_Restore_Point_v1.0_2026-11-18.md) offers an interpretation of the Pause and the Gardener. The [November 17 research provenance](Functional_Nonattachment_Pause_Principle_Research_Provenance_Restore_Point_v1_2026-11-17.md) traces the Pause Principle and its proposed tests. The [Agentic Gardener overview](../CompassionWare-Agentic-Gardener/README.md) and [bounded implementation experiments](../CompassionWare-Agentic-Gardener/implementation-experiments/README.md) show how related stewardship questions are being explored in practice.
+
 ## Collection, newest first
 
 | Date | Restore Point | Focus and status |
