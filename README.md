@@ -134,9 +134,9 @@ Do not optimize away care.
 
 Foundational Sankalpa
 
-The work is dedicated through this intention:
+The work is dedicated through [the current canonical Sankalpa](SANKALPA.md), revision CW-SANKALPA-20261204-02:
 
-To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.
+To make a positive contribution in the world that is consistent with and in harmony with the highest and best good, as well as the benefit and welfare, of all concerned, without exception, throughout time and space.
 
 This is an orientation rather than a claim to know what the highest good is.
 

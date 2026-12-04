@@ -8,7 +8,7 @@ Treat this file as a compact stewardship protocol for working in this repository
 
 ## Foundational orientation and living development
 
-Use [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for the current dedication and [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) for the foundation. Then consult the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for dated discoveries and working interpretations. Cite the specific artifact and its status. Look for an explicit supersession decision before carrying a reorientation into present stewardship.
+Use [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for the current dedication (CW-SANKALPA-20261204-02), its scope, and developmental record and [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) for the foundation. Then consult the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for dated discoveries and working interpretations. Cite the specific artifact and its status. Look for an explicit supersession decision before carrying a reorientation into present stewardship.
 
 ## Raw URLs for restricted fetch tools
 

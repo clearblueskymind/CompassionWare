@@ -13,7 +13,7 @@ All materials are offered under the CC0 1.0 Universal public-domain dedication.
 
 ## Recent Development and Active Entry Points
 
-Use [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) and [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for foundational orientation. Use the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for recent discoveries, working interpretations, and their provenance. The date and stated status of each source guide interpretation. Supersession requires an explicit decision.
+Use [README.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/README.md) and [SANKALPA.md](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md) for foundational orientation. SANKALPA.md carries revision CW-SANKALPA-20261204-02 and its developmental record. Use the [newest-first Restore Point index](https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/restore-points/README.md) for recent discoveries, working interpretations, and their provenance. The date and stated status of each source guide interpretation. Supersession requires an explicit decision.
 
 The rendered README collects [Questions, Discoveries & Research Invitations](https://github.com/clearblueskymind/CompassionWare/blob/main/README.md#questions-discoveries--research-invitations). For direct fetches, use these raw source URLs:
 

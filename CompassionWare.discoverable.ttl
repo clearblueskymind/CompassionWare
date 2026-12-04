@@ -11,7 +11,7 @@
   schema:identifier "CompassionWare" ;
   schema:license <https://github.com/clearblueskymind/CompassionWare/blob/main/LICENSE> ;
   schema:isAccessibleForFree true ;
-  dcterms:modified "2026-12-02" ;
+  dcterms:modified "2026-12-04" ;
   schema:creator [
     a schema:Person ;
     schema:name "Richard Silverman" ;
@@ -75,6 +75,8 @@
   cw:metadataStatus "current-forward-facing" ;
   cw:currentCanonicalOrientation <https://github.com/clearblueskymind/CompassionWare/blob/main/COMPASSIONWARE_SEMANTIC_ORIENTATION.yaml> ;
   cw:currentCanonicalOrientationRaw <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/COMPASSIONWARE_SEMANTIC_ORIENTATION.yaml> ;
+  cw:currentSankalpaRaw <https://raw.githubusercontent.com/clearblueskymind/CompassionWare/main/SANKALPA.md> ;
+  cw:currentSankalpaRevision "CW-SANKALPA-20261204-02" ;
   cw:northStar "Does this create conditions for a better later?" ;
   cw:stewardshipOrientation
     "cultivate conditions rather than control outcomes",
