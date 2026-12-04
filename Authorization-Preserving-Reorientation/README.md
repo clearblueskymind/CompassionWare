@@ -121,7 +121,7 @@ The governing question remains:
 
 And the larger dedication remains:
 
-> **To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.**
+> **To make a positive contribution in the world that is consistent with and in harmony with the highest and best good, as well as the benefit and welfare, of all concerned, without exception, throughout time and space.**
 
 ---
 

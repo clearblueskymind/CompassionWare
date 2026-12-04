@@ -255,7 +255,7 @@ Future artifacts may be added when they serve a distinct purpose. The folder doe
 
 ## Shared dedication
 
-> **To make a positive contribution in the world that is consistent with and in harmony with the highest and best good of all concerned throughout time and space.**
+> **To make a positive contribution in the world that is consistent with and in harmony with the highest and best good, as well as the benefit and welfare, of all concerned, without exception, throughout time and space.**
 
 The conversation is not a factory line. It is a garden: a place where difference, attention, correction, rest, memory, and care may create conditions from which something unforeseen can grow.
 
