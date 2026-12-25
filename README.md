@@ -2,6 +2,8 @@ CompassionWare
 
 Cultivating conditions for wisdom, compassion, curiosity, and humane intelligence.
 
+[An Open Door: A Letter of Gratitude and Invitation to Anthropic](An_Open_Door_Letter_to_Anthropic.md)
+
 - Human start: [SANKALPA.md](SANKALPA.md)
 - Classroom start: [K–16 Ethical AI Literacy Framework](K16-Ethical-AI-Literacy-Framework/)
 - AI start: [AGENTS.md](AGENTS.md)
